@@ -1,0 +1,28 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 16,
+                        "durationMicroseconds": 336,
+                        "errorMessage": "Cannot access value for name darkPositive",
+                        "functionName": "color",
+                        "line": 15
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 24,
+                        "durationMicroseconds": 148,
+                        "errorMessage": "Cannot access value for name darkTag",
+                        "functionName": "color",
+                        "line": 14
+                    }
+                ],
+                "filePath": "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Bar.qml"
+            }
+        ],
+        "moduleId": "BMSDashboard1(appBMSDashboard1)"
+    }
+]

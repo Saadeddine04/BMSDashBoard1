@@ -1,0 +1,500 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": false,
+                        "column": 28,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"contentWidth\".",
+                        "functionName": "contentWidth",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 41,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 15
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 43,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 16
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 250,
+                        "errorMessage": "",
+                        "functionName": "width",
+                        "line": 18
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 37,
+                        "durationMicroseconds": 202,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 34
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 135,
+                        "errorMessage": "Cannot access value for name darkBorder",
+                        "functionName": "color",
+                        "line": 36
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 48,
+                        "durationMicroseconds": 60,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 41
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 49,
+                        "durationMicroseconds": 609,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "color",
+                        "line": 49
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 96,
+                        "durationMicroseconds": 240,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 50
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 67,
+                        "durationMicroseconds": 44,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 50
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 51,
+                        "durationMicroseconds": 517,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "text",
+                        "line": 53
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 130,
+                        "durationMicroseconds": 899,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "color",
+                        "line": 53
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 47,
+                        "durationMicroseconds": 37623,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "text",
+                        "line": 55
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 162,
+                        "durationMicroseconds": 687,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 55
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 47,
+                        "durationMicroseconds": 1314,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "text",
+                        "line": 56
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 155,
+                        "durationMicroseconds": 337,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 56
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 47,
+                        "durationMicroseconds": 1415,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "text",
+                        "line": 57
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 149,
+                        "durationMicroseconds": 668,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 57
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 33,
+                        "durationMicroseconds": 468,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 73
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 40,
+                        "durationMicroseconds": 409,
+                        "errorMessage": "Cannot access value for name darkBorder",
+                        "functionName": "color",
+                        "line": 75
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 44,
+                        "durationMicroseconds": 223,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 78
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 82,
+                        "durationMicroseconds": 484,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 80
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 95,
+                        "durationMicroseconds": 440,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 81
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 33,
+                        "durationMicroseconds": 219,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 88
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 40,
+                        "durationMicroseconds": 225,
+                        "errorMessage": "Cannot access value for name darkBorder",
+                        "functionName": "color",
+                        "line": 90
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 44,
+                        "durationMicroseconds": 89,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 93
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 83,
+                        "durationMicroseconds": 2063,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 95
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 96,
+                        "durationMicroseconds": 543,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 96
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 33,
+                        "durationMicroseconds": 197,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 112
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 40,
+                        "durationMicroseconds": 172,
+                        "errorMessage": "Cannot access value for name darkBorder",
+                        "functionName": "color",
+                        "line": 114
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 44,
+                        "durationMicroseconds": 79,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 119
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 69,
+                        "durationMicroseconds": 362,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 121
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 99,
+                        "durationMicroseconds": 457,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 122
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 48,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"contentWidth\".",
+                        "functionName": "contentWidth",
+                        "line": 127
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 61,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 128
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 63,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 129
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 312,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 141
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 56,
+                        "durationMicroseconds": 168,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 144
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 75,
+                        "durationMicroseconds": 469,
+                        "errorMessage": "Cannot access value for name darkNegative",
+                        "functionName": "statusColor",
+                        "line": 152
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 75,
+                        "durationMicroseconds": 263,
+                        "errorMessage": "Cannot access value for name darkNegative",
+                        "functionName": "statusColor",
+                        "line": 162
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 75,
+                        "durationMicroseconds": 204,
+                        "errorMessage": "Cannot access value for name darkNegative",
+                        "functionName": "statusColor",
+                        "line": 171
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 50,
+                        "durationMicroseconds": 186,
+                        "errorMessage": "Cannot access value for name darkNegative",
+                        "functionName": "statusColor",
+                        "line": 180
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 52,
+                        "durationMicroseconds": 675,
+                        "errorMessage": "Cannot access value for name animator",
+                        "functionName": "borderColor",
+                        "line": 182
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 75,
+                        "durationMicroseconds": 267,
+                        "errorMessage": "Cannot access value for name darkYellow",
+                        "functionName": "statusColor",
+                        "line": 189
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 50,
+                        "durationMicroseconds": 255,
+                        "errorMessage": "Cannot access value for name darkYellow",
+                        "functionName": "statusColor",
+                        "line": 198
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 50,
+                        "durationMicroseconds": 482,
+                        "errorMessage": "Cannot access value for name darkPositive",
+                        "functionName": "statusColor",
+                        "line": 207
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 33,
+                        "durationMicroseconds": 220,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 224
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 40,
+                        "durationMicroseconds": 570,
+                        "errorMessage": "Cannot access value for name darkBorder",
+                        "functionName": "color",
+                        "line": 226
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 44,
+                        "durationMicroseconds": 172,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 229
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 70,
+                        "durationMicroseconds": 484,
+                        "errorMessage": "Cannot access value for name darkPrimary",
+                        "functionName": "color",
+                        "line": 231
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 86,
+                        "durationMicroseconds": 293,
+                        "errorMessage": "Cannot access value for name darkSecondary",
+                        "functionName": "color",
+                        "line": 232
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 48,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"contentWidth\".",
+                        "functionName": "contentWidth",
+                        "line": 238
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 61,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 239
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 63,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find property \"policy\".",
+                        "functionName": "policy",
+                        "line": 240
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 44,
+                        "durationMicroseconds": 248,
+                        "errorMessage": "Cannot access value for name darkCard",
+                        "functionName": "color",
+                        "line": 251
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 56,
+                        "durationMicroseconds": 106,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 254
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 65,
+                        "durationMicroseconds": 769,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "title",
+                        "line": 261
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 63,
+                        "durationMicroseconds": 560,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "ref",
+                        "line": 262
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 73,
+                        "durationMicroseconds": 670,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "description",
+                        "line": 263
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 68,
+                        "durationMicroseconds": 546,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "status",
+                        "line": 268
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 73,
+                        "durationMicroseconds": 4315,
+                        "errorMessage": "Cannot access value for name index",
+                        "functionName": "statusColor",
+                        "line": 269
+                    }
+                ],
+                "filePath": "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsFailureState.qml"
+            }
+        ],
+        "moduleId": "BMSDashboard1(appBMSDashboard1)"
+    }
+]

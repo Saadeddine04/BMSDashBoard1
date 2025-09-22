@@ -1,0 +1,25 @@
+<RCC>
+  <qresource prefix="/qt/qml/BMSDashboard1/">
+    <file alias="qml/Main.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Main.qml</file>
+    <file alias="qml/BmsLogo.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsLogo.qml</file>
+    <file alias="qml/BmsInfo.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo.qml</file>
+    <file alias="qml/SystemOnline.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/SystemOnline.qml</file>
+    <file alias="qml/Header.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Header.qml</file>
+    <file alias="qml/BmsInfo1.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo1.qml</file>
+    <file alias="qml/ProgBar.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/ProgBar.qml</file>
+    <file alias="qml/StatusCard2.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/StatusCard2.qml</file>
+    <file alias="qml/BmsInfo2.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo2.qml</file>
+    <file alias="qml/BmsInfo3.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo3.qml</file>
+    <file alias="qml/BmsFailureState.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsFailureState.qml</file>
+    <file alias="qml/Icon.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Icon.qml</file>
+    <file alias="qml/StatusCard3.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/StatusCard3.qml</file>
+    <file alias="qml/SOC.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/SOC.qml</file>
+    <file alias="qml/ErrorModel.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/ErrorModel.qml</file>
+    <file alias="qml/WarningModel.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/WarningModel.qml</file>
+    <file alias="qml/chart1.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/chart1.qml</file>
+    <file alias="qml/Button.qml">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Button.qml</file>
+    <file alias="resources.qrc">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/resources.qrc</file>
+    <file alias="icons.qrc">C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/icons.qrc</file>
+  </qresource>
+</RCC>
+

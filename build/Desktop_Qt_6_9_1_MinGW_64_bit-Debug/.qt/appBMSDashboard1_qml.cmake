@@ -1,0 +1,43 @@
+
+set(target "appBMSDashboard1")
+set(working_dir "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef")
+set(src_and_dest_list
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Main.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/Main.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsLogo.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsLogo.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsInfo.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/SystemOnline.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/SystemOnline.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Header.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/Header.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo1.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsInfo1.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/ProgBar.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/ProgBar.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/StatusCard2.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/StatusCard2.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo2.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsInfo2.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsInfo3.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsInfo3.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/BmsFailureState.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/BmsFailureState.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Icon.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/Icon.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/StatusCard3.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/StatusCard3.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/SOC.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/SOC.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/ErrorModel.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/ErrorModel.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/WarningModel.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/WarningModel.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/chart1.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/chart1.qml"
+    "C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef/qml/Button.qml"
+    "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1/qml/Button.qml"
+
+)
+set(timestamp_file "C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/appBMSDashboard1_qml.txt")

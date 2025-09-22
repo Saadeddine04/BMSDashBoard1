@@ -1,0 +1,21 @@
+module BMSDashboard1
+typeinfo appBMSDashboard1.qmltypes
+prefer :/qt/qml/BMSDashboard1/
+Main 1.0 qml/Main.qml
+BmsLogo 1.0 qml/BmsLogo.qml
+BmsInfo 1.0 qml/BmsInfo.qml
+SystemOnline 1.0 qml/SystemOnline.qml
+Header 1.0 qml/Header.qml
+BmsInfo1 1.0 qml/BmsInfo1.qml
+ProgBar 1.0 qml/ProgBar.qml
+StatusCard2 1.0 qml/StatusCard2.qml
+BmsInfo2 1.0 qml/BmsInfo2.qml
+BmsInfo3 1.0 qml/BmsInfo3.qml
+BmsFailureState 1.0 qml/BmsFailureState.qml
+Icon 1.0 qml/Icon.qml
+StatusCard3 1.0 qml/StatusCard3.qml
+SOC 1.0 qml/SOC.qml
+ErrorModel 1.0 qml/ErrorModel.qml
+WarningModel 1.0 qml/WarningModel.qml
+Button 1.0 qml/Button.qml
+

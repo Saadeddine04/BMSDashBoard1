@@ -1,0 +1,12 @@
+-I
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6
+-I
+C:/Qt/6.9.1/mingw_64/qml
+--resource
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/qmake_BMSDashboard1.qrc
+--resource
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/appBMSDashboard1_raw_qml_0.qrc
+--resource
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/appBMSDashboard1_raw_qml_0_extra_qmldirs.qrc
+--module
+BMSDashboard1

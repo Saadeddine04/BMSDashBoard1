@@ -1,0 +1,15 @@
+-rootPath
+C:/ProgramData/QtCreator/Links/d8f7493842082debe2c19215891cc9ef
+-cmake-output
+-output-file
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/qml_imports/appBMSDashboard1_build.cmake
+-importPath
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/BMSDashboard1
+-importPath
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6
+-importPath
+C:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/qmake_BMSDashboard1.qrc
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/appBMSDashboard1_raw_qml_0.qrc
+C:/ProgramData/QtCreator/Links/155781473579c36ba82df1ffa98bc9b6/.qt/rcc/appBMSDashboard1_raw_qml_0_extra_qmldirs.qrc

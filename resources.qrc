@@ -1,0 +1,17 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file>qml/icons/battery.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>qml/statusCard3.qml</file>
+        <file>qml/StatusCard3.qml</file>
+        <file>qml/sss.qml</file>
+        <file>qml/SOC.qml</file>
+        <file>qml/ErrorModel.qml</file>
+        <file>qml/WarningModel.qml</file>
+        <file>qml/cahrt1.qml</file>
+        <file>qml/chart1.qml</file>
+        <file>qml/Button.qml</file>
+        <file>statusFailure.qml</file>
+    </qresource>
+</RCC>
